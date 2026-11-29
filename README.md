@@ -41,7 +41,7 @@ the tasks, keeping yours.
 
 ## Makefile contract
 
-The Makefile has the targets every WarpEngine template shares: `build`, `run`, `check` (the CI's check step runs it in the builder image),
+The Makefile has the targets every WarpEngine template shares: `build`, `run`, `check` (local checks; the CI runs only the checks the marker turns on),
 `clean`, `web` (the WebAssembly build with its page in `dist/`, which Play plays) and `mac-release` (the mac zips, built and released on a Mac). `warp-engine check makefile` of the
 [WarpEngine CLI](https://wiki.teletypegames.org/godoc/warp-engine-cli/latest/cmd/warp-engine/)
 checks a project against it. `check` is `go vet`.
