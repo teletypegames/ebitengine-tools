@@ -17,6 +17,7 @@ projects, in the same spirit as [tic80-tools](../tic80-tools).
 - `hello/` — the smallest Ebitengine game: a window that prints
   "Hello World" (`main.go`, `go.mod`, `go.sum`, `.gitignore`). The Go
   module is called `game`, so it builds under any project name.
+- `example-claude.md` → `CLAUDE.md` and `example-assets-readme.md` → `assets_src/README.md`: a new game's graphics are `.aseprite` sources in `assets_src/` that WarpEngine Paint exports (`warpengine-paint`, the ttg plugin's `we-game-graphics` skill); never hand-written graphics data
 - `warp-template.json` — what *WarpEngine: New Game* (WarpEngine
   Toolbox) copies for "Start from the template only": the Makefile,
   the VS Code tasks and the `hello/` sources at the project root. The

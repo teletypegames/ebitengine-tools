@@ -5,7 +5,9 @@
     "hello/main.go": "main.go",
     "hello/go.mod": "go.mod",
     "hello/go.sum": "go.sum",
-    "hello/.gitignore": ".gitignore"
+    "hello/.gitignore": ".gitignore",
+    "example-claude.md": "CLAUDE.md",
+    "example-assets-readme.md": "assets_src/README.md"
   },
   "devcontainer": {
     "files": {
