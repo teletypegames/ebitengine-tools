@@ -22,7 +22,7 @@ projects, in the same spirit as [tic80-tools](../tic80-tools).
   Toolbox) copies for "Start from the template only": the Makefile,
   the VS Code tasks and the `hello/` sources at the project root. The
   toolbox sets `PROJECT` and writes `.woodpecker.yaml` and
-  `metadata.json` itself.
+  `we.metadata.json` itself.
 - `web/index.html` — the HTML shell downloaded by `make web` / `make export` and
   packaged next to the `.wasm` build.
 
