@@ -7,7 +7,8 @@
     "hello/go.sum": "go.sum",
     "hello/.gitignore": ".gitignore",
     "example-claude.md": "CLAUDE.md",
-    "example-assets-readme.md": "assets_src/README.md"
+    "example-assets-readme.md": "assets_src/README.md",
+    "example-paint.json": "we.paint.json"
   },
   "devcontainer": {
     "files": {
